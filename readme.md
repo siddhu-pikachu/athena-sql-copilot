@@ -1,7 +1,3 @@
-Perfect 👍 let’s lock this down into a **clean “Getting Started” guide** for your repo. If someone clones your fork fresh, these are the exact steps they’ll follow to get Chunks 1–4 running.
-
----
-
 # 🦾 Athena SQL Copilot — Setup & Run Guide
 
 This project is split into 4 chunks:
@@ -180,9 +176,4 @@ Go to [http://localhost:8501](http://localhost:8501)
 * Run **CTAS → Parquet** queries (chunk 1.5) to reduce bytes scanned.
 * Add charts in Streamlit (bar for payment type, line chart for daily trips).
 * Deploy API (FastAPI) + UI (Streamlit) to ECS/EKS with secrets in AWS Secrets Manager.
-
----
-
-✅ That’s the full lifecycle: from setup → API → agent → UI.
-Would you like me to also create a **README.md** file with these instructions so you can commit it directly to your repo?
 
